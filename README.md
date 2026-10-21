@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack | MERN | Next.js/React | Node.js | Express/NestJS</h3>
 
 - 🔭 I'm currently working on **Next.js and NestJS projects**
-- 🌱 I'm currently learning **system design, Better Auth**
+- 🌱 I'm currently learning **system design**
 - 💬 Ask me about **Node.js, React, MySQL, MongoDB**
 - 📫 How to reach me: saadurrehman8113@gmail.com
 
