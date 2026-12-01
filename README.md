@@ -3,7 +3,7 @@
 
 - 🔭 I'm currently working on **Next.js and NestJS projects**
 - 🌱 I'm currently learning **system design**
-- 💬 Ask me about **Node.js, React, MySQL, MongoDB**
+- 💬 Ask me about **Node.js, React, Express, MongoDB, MySQL, Python**
 - 📫 How to reach me: saadurrehman8113@gmail.com
 
 ## Languages and Tools
